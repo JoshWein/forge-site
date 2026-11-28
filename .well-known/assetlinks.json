@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.forgefitness.app",
+      "sha256_cert_fingerprints": [
+        "B0:B5:23:CB:6C:45:A8:26:CC:74:1F:F7:9E:2A:BB:B3:CB:7A:DC:BD:B0:21:F8:A4:70:43:95:7A:BE:DE:4C:E6"
+      ]
+    }
+  }
+]
