@@ -1,6 +1,23 @@
 [
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.lanternbyte.lanternfit",
+      "sha256_cert_fingerprints": [
+        "B0:B5:23:CB:6C:45:A8:26:CC:74:1F:F7:9E:2A:BB:B3:CB:7A:DC:BD:B0:21:F8:A4:70:43:95:7A:BE:DE:4C:E6",
+        "4B:01:91:DF:C9:E5:DF:FA:32:C7:86:8A:08:B7:89:EE:AE:4F:41:B3:12:9C:E6:72:73:22:F4:90:60:A7:CA:FD",
+        "F7:E5:4C:4C:92:34:C2:80:EA:96:D9:92:0B:43:DC:07:E5:FF:7F:87:64:09:02:5F:49:22:40:A4:BF:72:EE:43",
+        "7D:72:99:3D:29:21:6D:5C:B8:5F:B6:9B:24:AA:2F:75:8A:91:5C:63:06:4B:A4:FF:6A:0C:27:AD:5E:11:0D:96"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
     "target": {
       "namespace": "android_app",
       "package_name": "com.forgefitness.app",
